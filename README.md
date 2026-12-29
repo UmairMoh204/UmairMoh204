@@ -12,7 +12,7 @@
 * UX/UI Design Certification from **Prime Digital Academy**
 * Former **UX Design Intern @ Amazon PXT** and **UX Research Intern @ City of Saint Paul**
 * **Posse Foundation Leadership Scholar** and **UNCF/3M Scholarship Recipient**
-* 
+
 ---
 
 ### Programming and Development
