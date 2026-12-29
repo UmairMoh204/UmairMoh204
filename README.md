@@ -1,20 +1,20 @@
-# Hi, I'm Hamza 👋
+# Hi, I'm Hamza!
 
 ---
 
-## 👨🏾‍💻 About Me
+## About Me
 
 ### IT Support | Desktop Support | Service Desk | End-User Support
 
 **Twin Cities, Minnesota**
 
-* 🎓 B.A. in **Computer Science** with a **Cognitive Science concentration** and **Psychology minor** from Macalester College
-* 🎨 UX/UI Design Certification from **Prime Digital Academy**
-* 📦 Former **UX Design Intern @ Amazon PXT**
-* 🏙️ Former **UX Research Intern @ City of Saint Paul**
-* 🏆 **Posse Foundation Leadership Scholar** and **UNCF/3M Scholarship Recipient**
-* 🧠 Interested in **Design Engineering, Human-Computer Interaction, AI, and intelligent interfaces**
-* 🚀 Currently building projects that combine **design, frontend development, full-stack engineering, and AI**
+* B.A. in **Computer Science** with a **Cognitive Science concentration** and **Psychology minor** from Macalester College
+* UX/UI Design Certification from **Prime Digital Academy**
+* Former **UX Design Intern @ Amazon PXT**
+* Former **UX Research Intern @ City of Saint Paul**
+* **Posse Foundation Leadership Scholar** and **UNCF/3M Scholarship Recipient**
+* Interested in **Design Engineering, Human-Computer Interaction, AI, and intelligent interfaces**
+* Currently building projects that combine **design, frontend development, full-stack engineering, and AI**
 
 ---
 
@@ -32,6 +32,16 @@
 | [IT Automation Toolkit](https://github.com/YOUR_GITHUB_USERNAME/it-automation-toolkit) | Planned | PowerShell and Python scripts for user provisioning, account checks, system reporting, and repetitive support tasks |
 | [Endpoint Support Documentation Library](https://github.com/YOUR_GITHUB_USERNAME/endpoint-support-documentation) | Planned | Repeatable troubleshooting guides for printers, Outlook profiles, mapped drives, account lockouts, software installation, and common Windows issues |
 
+## Software and Machine Learning Projects
+
+| Project | Status | What It Demonstrates |
+| --- | --- | --- |
+| Football Play Prediction System | Completed | R, XGBoost, Shiny, machine learning, regression modeling, and interactive play prediction |
+| MyMarketPlace | Completed | React, Django, SQL, REST APIs, authentication, Stripe integration, and full-stack development |
+| Gesture Recognition | Completed | Java, human-computer interaction, $1 Gesture Recognizer, and interactive gesture recognition |
+
+---
+
 ## How I Troubleshoot
 
 My approach to a support issue is:
@@ -46,13 +56,3 @@ My approach to a support issue is:
 8. **Escalate with evidence:** If another team is needed, provide logs, screenshots, tests performed, business impact, and what has already been ruled out.
 
 ---
-
-## 🧪 Things I've Built
-
-| Project | Status | What It Demonstrates |
-| --- | --- | --- |
-| 🏈 Football Play Prediction System | Completed | R, XGBoost, Shiny, machine learning, regression modeling, and interactive play prediction |
-| 🛒 MyMarketPlace | Completed | React, Django, SQL, REST APIs, authentication, Stripe integration, and full-stack development |
-| ✍🏾 Gesture Recognition | Completed | Java, human-computer interaction, $1 Gesture Recognizer, and interactive gesture recognition |
-
-
