@@ -1,14 +1,12 @@
 # Hi, I'm Hamza 👋
 
-### Designer who codes. Engineer who thinks about the user.
-
-I'm a **Computer Science graduate from Macalester College** with a background spanning **UX design, user research, and software engineering**. I'm interested in the space where design and engineering overlap — turning ideas and prototypes into thoughtful, functional experiences.
-
-My long-term goal is to grow into a **Design Technologist / UX Engineer**, working between product design and engineering to prototype, build, and experiment with new interactions.
-
 ---
 
 ## 👨🏾‍💻 About Me
+
+### IT Support | Desktop Support | Service Desk | End-User Support
+
+**Twin Cities, Minnesota**
 
 * 🎓 B.A. in **Computer Science** with a **Cognitive Science concentration** and **Psychology minor** from Macalester College
 * 🎨 UX/UI Design Certification from **Prime Digital Academy**
@@ -20,65 +18,55 @@ My long-term goal is to grow into a **Design Technologist / UX Engineer**, worki
 
 ---
 
-## 🛠️ Design × Engineering
+### Programming and Development
 
-I enjoy working across the product lifecycle:
+[![Skills](https://skillicons.dev/icons?i=html,css,js,ts,react,python,java,c,flask,django,postgres,mysql,git,github,gcp,figma&perline=8)](https://skillicons.dev)
 
-**Research → Interaction Design → Prototyping → Development → Iteration**
+## What I Bring to IT Support
 
-Rather than treating design and engineering as separate disciplines, I'm interested in understanding how technical constraints influence design — and how design thinking can influence the systems we build.
+- **Technical foundation:** Computer science education covering programming, algorithms, data structures, databases, operating systems concepts, and software development.
+- **User-centered troubleshooting:** Experience researching how employees interact with enterprise systems and identifying where workflows create confusion or unnecessary work.
+- **Customer-facing support:** Retail and security roles that required explaining problems clearly, de-escalating frustration, and helping people under time pressure.
+- **Security awareness:** Asset protection and security operations experience involving incident documentation, access awareness, observation, escalation, and protecting people and property.
+- **Systems thinking:** A habit of looking beyond the immediate symptom to understand the process, permissions, configuration, or human factors that caused the issue.
+- **Documentation:** Experience turning research, workflows, and technical decisions into material that other people can understand and act on.
 
-```text
-DESIGN                          ENGINEERING
-   │                                │
-   │   Research                     │   React
-   │   Interaction Design           │   JavaScript
-   │   Prototyping                  │   Python
-   │   Design Systems               │   Django
-   │   Usability                    │   REST APIs
-   │                                │
-   └──────── Design Technology ─────┘
-```
+### IT Areas I Am Building Hands-On Experience In
 
----
+- Windows and Windows Server administration
+- Active Directory users, groups, organizational units, and Group Policy
+- Microsoft Entra ID and Microsoft 365 administration
+- Microsoft Azure fundamentals
+- Help-desk ticketing and incident documentation with osTicket
+- DNS, DHCP, VPN, and basic network troubleshooting
+- File-share and NTFS permissions
+- Account lockouts, password resets, onboarding, and offboarding
+- Printer, mapped-drive, email-profile, and endpoint troubleshooting
+- PowerShell and Python automation for repetitive IT tasks
+- ITIL incident-management and service-request concepts
 
-## ⚙️ Technologies
+## IT Projects
 
-### Languages
+| Project | Status | What It Demonstrates |
+| --- | --- | --- |
+| [Enterprise IT Help Desk Home Lab](https://github.com/YOUR_GITHUB_USERNAME/enterprise-it-help-desk-home-lab) | Planned | Windows Server, Active Directory, Group Policy, file permissions, osTicket, onboarding/offboarding, and documented support tickets |
+| [Microsoft Entra ID Identity and Access Lab](https://github.com/YOUR_GITHUB_USERNAME/microsoft-entra-id-lab) | Planned | User and group administration, MFA troubleshooting, access reviews, conditional-access concepts, and identity lifecycle management |
+| [Network Troubleshooting Lab](https://github.com/YOUR_GITHUB_USERNAME/network-troubleshooting-lab) | Planned | DNS, DHCP, IP addressing, VPN connectivity, gateway problems, and structured network diagnostics |
+| [IT Automation Toolkit](https://github.com/YOUR_GITHUB_USERNAME/it-automation-toolkit) | Planned | PowerShell and Python scripts for user provisioning, account checks, system reporting, and repetitive support tasks |
+| [Endpoint Support Documentation Library](https://github.com/YOUR_GITHUB_USERNAME/endpoint-support-documentation) | Planned | Repeatable troubleshooting guides for printers, Outlook profiles, mapped drives, account lockouts, software installation, and common Windows issues |
 
-`Python` `Java` `JavaScript` `HTML` `CSS` `SQL` `R`
+## How I Troubleshoot
 
-### Frameworks & Development
+My approach to a support issue is:
 
-`React` `Django` `Flask` `Shiny` `REST APIs` `JWT Authentication`
-
-### Design
-
-`Figma` `FigJam` `Wireframing` `Interactive Prototyping` `User Flows` `Information Architecture` `Usability Testing`
-
-### Tools
-
-`Git` `GitHub` `VS Code` `Figma` `RStudio`
-
----
-
-## 💼 Experience
-
-### Amazon — People eXperience Technology (PXT)
-
-**UX Design Intern**
-
-Worked at the intersection of **product design, research, and engineering** on employee-facing experiences.
-
-I designed a mobile-first Self Help experience, worked with existing user research and inquiry data, evaluated user flows, and collaborated with UX, product, and engineering partners to improve how employees discover and navigate transfer information.
-
-### City of Saint Paul
-
-**UX Research Intern**
-
-Conducted user research and card-sorting studies to understand how people navigated Human Resources information.
-
-Translated research findings into **information architecture and user flows** designed to make complex government information easier to find and understand.
+1. **Understand the impact:** Who is affected, what work is blocked, and how urgent is the issue?
+2. **Clarify the symptoms:** When did it start, what changed, and can the problem be reproduced?
+3. **Check the basics:** Power, connectivity, account status, permissions, configuration, and known outages.
+4. **Isolate the cause:** Test one variable at a time instead of making several changes at once.
+5. **Apply the smallest safe fix:** Restore service without creating a security or data-loss risk.
+6. **Verify with the user:** Confirm that the original task works, not merely that the error message disappeared.
+7. **Document the resolution:** Record the cause, solution, and prevention steps so the next technician does not have to start from zero.
+8. **Escalate with evidence:** If another team is needed, provide logs, screenshots, tests performed, business impact, and what has already been ruled out.
 
 ---
 
@@ -102,37 +90,6 @@ Built a full-stack marketplace with authentication, product listings, shopping-c
 
 Implemented the **$1 Gesture Recognizer** and built an interactive interface for drawing, storing, and recognizing custom gestures.
 
----
-
-## 🔭 Where I'm Heading
-
-I'm especially interested in roles where the boundary between **designer and engineer becomes blurry**.
-
-```text
-UX Design
-    ↓
-Interaction Design
-    ↓
-Creative Prototyping
-    ↓
-Design Engineering
-    ↓
-Design Technologist / UX Engineer
-```
-
-I'm continuing to strengthen my frontend engineering, interaction design, prototyping, and AI skills so I can build experiences — not just design what they should look like.
-
-Areas I'm particularly interested in:
-
-* 🧩 **Design Engineering**
-* 🖥️ **UX Engineering**
-* 🧪 **Creative / Technical Prototyping**
-* 🤖 **AI + Human-Computer Interaction**
-* 🦾 **Human-Robot Interaction**
-* ✨ **Emerging Interfaces & Interaction Models**
-
----
-
 ## 🤝 Let's Connect
 
 I'm always interested in connecting with designers, engineers, researchers, and technologists working at the intersection of **design and technology**.
@@ -141,7 +98,4 @@ I'm always interested in connecting with designers, engineers, researchers, and 
 💻 **GitHub:** https://github.com/UmairMoh204
 💼 **LinkedIn:** https://www.linkedin.com/in/hamza-mohammed23/
 
----
-
-> **My goal isn't just to design interfaces or write code — it's to understand both well enough to build better interactions between people and technology.**
 
