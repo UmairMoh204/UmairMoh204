@@ -1,4 +1,4 @@
-# Hi, I'm Hamza!
+# Hi, I'm Umair!
 
 ---
 
@@ -10,12 +10,9 @@
 
 * B.A. in **Computer Science** with a **Cognitive Science concentration** and **Psychology minor** from Macalester College
 * UX/UI Design Certification from **Prime Digital Academy**
-* Former **UX Design Intern @ Amazon PXT**
-* Former **UX Research Intern @ City of Saint Paul**
+* Former **UX Design Intern @ Amazon PXT** and **UX Research Intern @ City of Saint Paul**
 * **Posse Foundation Leadership Scholar** and **UNCF/3M Scholarship Recipient**
-* Interested in **Design Engineering, Human-Computer Interaction, AI, and intelligent interfaces**
-* Currently building projects that combine **design, frontend development, full-stack engineering, and AI**
-
+* 
 ---
 
 ### Programming and Development
