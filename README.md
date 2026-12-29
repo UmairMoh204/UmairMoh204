@@ -36,7 +36,7 @@
 
 | Project | Status | What It Demonstrates |
 | --- | --- | --- |
-| Football Play Prediction System | Completed | R, XGBoost, Shiny, machine learning, regression modeling, and interactive play prediction |
+| [Football Play Prediction System](https://drive.google.com/file/d/1gVC7TZFcOzpTVTtDekV-TyPRvwZJiwCO/view?usp=sharing) | Completed | R, XGBoost, Shiny, machine learning, regression modeling, and interactive play prediction |
 | MyMarketPlace | Completed | React, Django, SQL, REST APIs, authentication, Stripe integration, and full-stack development |
 | Gesture Recognition | Completed | Java, human-computer interaction, $1 Gesture Recognizer, and interactive gesture recognition |
 
