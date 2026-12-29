@@ -22,29 +22,6 @@
 
 [![Skills](https://skillicons.dev/icons?i=html,css,js,ts,react,python,java,c,flask,django,postgres,mysql,git,github,gcp,figma&perline=8)](https://skillicons.dev)
 
-## What I Bring to IT Support
-
-- **Technical foundation:** Computer science education covering programming, algorithms, data structures, databases, operating systems concepts, and software development.
-- **User-centered troubleshooting:** Experience researching how employees interact with enterprise systems and identifying where workflows create confusion or unnecessary work.
-- **Customer-facing support:** Retail and security roles that required explaining problems clearly, de-escalating frustration, and helping people under time pressure.
-- **Security awareness:** Asset protection and security operations experience involving incident documentation, access awareness, observation, escalation, and protecting people and property.
-- **Systems thinking:** A habit of looking beyond the immediate symptom to understand the process, permissions, configuration, or human factors that caused the issue.
-- **Documentation:** Experience turning research, workflows, and technical decisions into material that other people can understand and act on.
-
-### IT Areas I Am Building Hands-On Experience In
-
-- Windows and Windows Server administration
-- Active Directory users, groups, organizational units, and Group Policy
-- Microsoft Entra ID and Microsoft 365 administration
-- Microsoft Azure fundamentals
-- Help-desk ticketing and incident documentation with osTicket
-- DNS, DHCP, VPN, and basic network troubleshooting
-- File-share and NTFS permissions
-- Account lockouts, password resets, onboarding, and offboarding
-- Printer, mapped-drive, email-profile, and endpoint troubleshooting
-- PowerShell and Python automation for repetitive IT tasks
-- ITIL incident-management and service-request concepts
-
 ## IT Projects
 
 | Project | Status | What It Demonstrates |
@@ -72,30 +49,10 @@ My approach to a support issue is:
 
 ## 🧪 Things I've Built
 
-### 🏈 Football Play Prediction System
-
-**R · XGBoost · Shiny · Machine Learning**
-
-Built and tuned an XGBoost regression model that uses situational football features to estimate play outcomes, then developed an interactive **R Shiny interface** for scenario-based inference and play selection.
-
-### 🛒 MyMarketPlace
-
-**React · Django · SQL · REST APIs**
-
-Built a full-stack marketplace with authentication, product listings, shopping-cart functionality, Stripe integration, order management, and administrative tools.
-
-### ✍🏾 Gesture Recognition
-
-**Java · Human-Computer Interaction**
-
-Implemented the **$1 Gesture Recognizer** and built an interactive interface for drawing, storing, and recognizing custom gestures.
-
-## 🤝 Let's Connect
-
-I'm always interested in connecting with designers, engineers, researchers, and technologists working at the intersection of **design and technology**.
-
-🌐 **Portfolio:** https://hamzastudio.co
-💻 **GitHub:** https://github.com/UmairMoh204
-💼 **LinkedIn:** https://www.linkedin.com/in/hamza-mohammed23/
+| Project | Status | What It Demonstrates |
+| --- | --- | --- |
+| 🏈 Football Play Prediction System | Completed | R, XGBoost, Shiny, machine learning, regression modeling, and interactive play prediction |
+| 🛒 MyMarketPlace | Completed | React, Django, SQL, REST APIs, authentication, Stripe integration, and full-stack development |
+| ✍🏾 Gesture Recognition | Completed | Java, human-computer interaction, $1 Gesture Recognizer, and interactive gesture recognition |
 
 
